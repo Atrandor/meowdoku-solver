@@ -5,8 +5,8 @@ Native Android-App (Kotlin, ohne Abhängigkeiten): Screenshot laden → Raster u
 
 ## Bauen über GitHub
 1. Inhalt dieses Ordners in ein GitHub-Repository hochladen (Branch `main`).
-2. Tab **Actions** → „Build APK“ läuft automatisch (oder „Run workflow“).
-3. Fertige APK unter **Artifacts → MeowdokuSolver-debug-apk** herunterladen und installieren.
+2. Tab **Actions** → „Build Release APK“ läuft automatisch (oder „Run workflow“).
+3. Fertige APK unter **Artifacts → MeowdokuSolver-release-apk** herunterladen und installieren.
 
 ## Bedienung
 - „Screenshot laden“ oder Screenshot in der Galerie → Teilen → Meowdoku Solver.
